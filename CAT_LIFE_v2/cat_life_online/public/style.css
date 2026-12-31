@@ -1,0 +1,16 @@
+*{box-sizing:border-box}html,body,#game{width:100%;height:100%;margin:0;overflow:hidden;font-family:system-ui,Tahoma,sans-serif}
+body{background:#a9bac0;color:#202b2b;touch-action:none}canvas{display:block;width:100%;height:100%}
+.panel{position:fixed;z-index:5;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(88vw,410px);padding:30px 25px;border-radius:24px;text-align:center;background:rgba(25,34,37,.88);color:#f3eee5;border:1px solid #ffffff26;box-shadow:0 25px 90px #10191d99;backdrop-filter:blur(18px)}
+.logo{font-size:36px;font-weight:950;color:#e6c99d;letter-spacing:2px}.panel p{margin:8px 0 22px;color:#c2c5bd}
+input,button{font:inherit;border:0;border-radius:13px;padding:13px 14px}.panel input{width:100%;background:#e9e6de;color:#202729;text-align:center;outline:2px solid transparent}.panel input:focus{outline-color:#c4a574}
+button{cursor:pointer;background:#b18b58;color:#171d1d;font-weight:850}#playBtn{width:100%;margin-top:12px}.panel small{display:block;color:#b3b7b2;line-height:1.7;margin-top:15px;font-size:11px}
+.hidden{display:none!important}#hud{position:fixed;top:15px;left:15px;right:15px;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.hud-pill{background:#182224c9;color:#f2eee6;border:1px solid #ffffff25;border-radius:99px;padding:10px 15px;font-weight:750;backdrop-filter:blur(10px)}
+#hint{position:fixed;top:68px;left:50%;transform:translateX(-50%);background:#172323d9;color:#f2eee6;border:1px solid #ffffff25;border-radius:99px;padding:9px 15px;font-size:12px;white-space:nowrap}
+#joystick{position:fixed;bottom:25px;left:22px;width:120px;height:120px;border-radius:50%;background:#18232366;border:2px solid #ffffff70;display:flex;align-items:center;justify-content:center;touch-action:none}
+#stick{width:48px;height:48px;border-radius:50%;background:#d3b27c;box-shadow:0 3px 14px #0008}
+#chatBox{position:fixed;bottom:18px;right:16px;width:min(300px,54vw);color:#f5f0e7}#chatMessages{max-height:130px;overflow:auto;margin-bottom:7px;display:flex;flex-direction:column;gap:4px}
+.chat-line{background:#182323d9;border:1px solid #ffffff1c;border-radius:12px;padding:7px 10px;font-size:12px;overflow-wrap:anywhere}
+#chatForm{display:flex;gap:5px}#chatInput{min-width:0;flex:1;background:#f0eee8}#chatForm button{padding:0 12px}
+#toast{position:fixed;bottom:155px;left:50%;transform:translateX(-50%);color:#f6f1e8;background:#172323e8;border:1px solid #ffffff30;border-radius:99px;padding:10px 15px;font-size:12px}
+@media(min-width:700px){#joystick{display:none!important}#chatBox{width:310px}}

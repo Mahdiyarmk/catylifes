@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#17251f">
+  <title>CAT LIFE | زندگی گربه‌ها</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game"></div>
+
+  <section id="welcome" class="panel">
+    <div class="logo">🐾 CAT LIFE</div>
+    <p>یک شهر کوچک، کلی دوست پشمالو!</p>
+    <input id="playerName" maxlength="16" placeholder="اسم گربه‌ات رو بنویس" autocomplete="off">
+    <button id="playBtn">ورود به شهر</button>
+    <small>نسخه آزمایشی آنلاین · برای بازی چندنفره، همه باید به یک آدرس سرور وصل شوند.</small>
+  </section>
+
+  <header id="hud" class="hidden">
+    <div class="hud-pill">🐱 <span id="myName">گربه</span></div>
+    <div class="hud-pill">👥 <span id="playerCount">1</span> بازیکن آنلاین</div>
+  </header>
+
+  <div id="hint" class="hidden">برای حرکت از کلیدهای WASD یا جوی‌استیک استفاده کن.</div>
+
+  <div id="joystick" class="hidden">
+    <div id="stick"></div>
+  </div>
+
+  <section id="chatBox" class="hidden">
+    <div id="chatMessages"></div>
+    <form id="chatForm">
+      <input id="chatInput" maxlength="120" placeholder="به بقیه پیام بده...">
+      <button type="submit">ارسال</button>
+    </form>
+  </section>
+
+  <div id="toast" class="hidden"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
